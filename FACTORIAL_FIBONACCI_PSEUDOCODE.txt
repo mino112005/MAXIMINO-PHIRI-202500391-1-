@@ -1,0 +1,58 @@
+FACTORIAL PSEUDOCODE
+ALGORITHM Factorial(n)
+    INPUT: n (non-negative integer)
+    OUTPUT: factorial value of n
+    
+    BEGIN
+        // Step 1: Input Validation
+        IF n is not an integer THEN
+            RAISE TypeError
+        END IF
+        
+        IF n < 0 THEN
+            RAISE ValueError
+        END IF
+        
+        // Step 2: Base Case Check
+        IF n == 0 OR n == 1 THEN
+            RETURN 1
+        END IF
+        
+        // Step 3: Recursive Case
+        result ← n × Factorial(n - 1)
+        RETURN result
+        
+    END
+
+
+
+
+FIBONACCI PSEUDOCODE
+ALGORITHM Fibonacci(n)
+    INPUT: n (non-negative integer, position in sequence)
+    OUTPUT: nth Fibonacci number
+    
+    BEGIN
+        // Step 1: Input Validation
+        IF n is not an integer THEN
+            RAISE TypeError
+        END IF
+        
+        IF n < 0 THEN
+            RAISE ValueError
+        END IF
+        
+        // Step 2: Base Cases
+        IF n == 0 THEN
+            RETURN 0
+        END IF
+        
+        IF n == 1 THEN
+            RETURN 1
+        END IF
+        
+        // Step 3: Recursive Case
+        result ← Fibonacci(n - 1) + Fibonacci(n - 2)
+        RETURN result
+        
+    END
